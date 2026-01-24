@@ -9,10 +9,10 @@ Turn an approved initiative into an actionable plan and backlog for delivery.
 - Align timelines, releases, and responsibilities
 
 ## Activities
-1. Kickoff meeting with stakeholders and delivery team
+1. Kickoff meeting with stakeholders and delivery team (including UX Designer for design-heavy features)
 2. Create prioritized backlog with acceptance criteria
 3. Estimate scope (T-shirt sizing or story points)
-4. Define Definition of Done (DoD)
+4. Define Definition of Done (DoD) — including design review and usability validation for UX-impacting items
 5. Identify dependencies and integration points
 6. Create release plan and milestone map
 
@@ -24,6 +24,7 @@ Turn an approved initiative into an actionable plan and backlog for delivery.
 - Estimate:
 - Owner:
 - Related docs/links:
+- UX considerations (if applicable): wireframes, design specs, accessibility requirements
 
 ## Sprint / Iteration Planning
 - Timebox planning to agreed sprint length
