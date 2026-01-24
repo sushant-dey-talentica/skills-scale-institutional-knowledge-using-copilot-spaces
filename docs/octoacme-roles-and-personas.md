@@ -199,5 +199,5 @@ Stakeholders provide strategic direction, business context, and approval for maj
 ## How these personas are used in the exercise
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
 - Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
-- The personas cover both core delivery roles (Developers, Product Managers, Project Managers) and cross-functional roles (Scrum Master, UX Designer, DevOps Engineer) as well as strategic stakeholder roles (Executive Sponsor, Customer Advisor) to ensure comprehensive project clarity and execution.
+- The personas cover both core delivery roles (Developers, Product Managers, Project Managers) and cross-functional roles (Scrum Master, UX Designer, DevOps Engineer). They also include strategic stakeholder roles (Executive Sponsor, Customer Advisor) to ensure comprehensive project clarity and execution.
 

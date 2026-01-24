@@ -111,13 +111,15 @@ Ensure all necessary prerequisites are met before deploying to production. This 
 
 Trigger rollback if any of the following occur:
 - Critical functionality is broken or unavailable
-- Error rate exceeds [X]% threshold
-- Performance degradation exceeds [Y]% threshold
+- Error rate exceeds acceptable threshold (e.g., 5% increase from baseline, or as defined for your application)
+- Performance degradation exceeds acceptable threshold (e.g., 50% increase in latency, or as defined for your application)
 - Security vulnerability exposed
 - Data integrity issues detected
 - Unable to proceed with deployment safely
 
-**Rollback Decision Maker:** [DevOps Engineer / Project Manager / On-call Lead]
+**Note:** Specific thresholds should be defined during release planning based on your application's baseline metrics and business requirements.
+
+**Rollback Decision Maker:** DevOps Engineer in consultation with Project Manager or On-call Lead. For critical incidents, escalate to Tech Lead or executive on-call if needed.
 
 ---
 
